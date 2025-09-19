@@ -1,0 +1,6 @@
+*.Rhistory
+*.Renviron
+*.R
+*.r
+*
+!.gitignore
